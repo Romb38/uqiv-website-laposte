@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>La poste ferme ses bureaux ! Dites NON – Grenoble</title>
+    <meta name="description" content="Quatre bureaux de poste grenoblois menacés de fermeture d’ici fin 2027, dont deux avant Noël. Rassemblement le Samedi 19 décembre à 10h.">
+    <meta property="og:title" content="La poste ferme ses bureaux ! Dites NON">
+    <meta property="og:image" content="images/affiche-photo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:wght@600;700&display=swap">
+    <link rel="icon" type="image/x-icon" href="images/favicon.png">
+  </head>
+  <body>
+
+  <!-- Bandeau du haut : rempli par script.js avec le premier rendez-vous à venir -->
+  <a class="bandeau" href="#mobilisation"><span class="emoji">❗</span> <span id="bandeau-texte">Rassemblement à l'ancien bureau de poste de Chavant , Vendredi 19 décembre, 10h</span></a>
+
+  <header class="entete">
+    <a class="collectif" href="#">
+      <span class="gros">J’aime ma poste à Grenoble !</span>
+      <span class="petit">Habitants, syndicats, élus, unions de quartier et commerçants pour le maintien des services de proximité.</span>
+    </a>
+    <nav>
+      <a class="alerte" href="#mobilisation"><span class="emoji">❗</span> Mobilisation</a>
+      <a href="#bureaux">Les bureaux</a>
+      <a href="#actus">Actualités</a>
+      <a href="#idees">Vos idées</a>
+      <a href="docs/affiche-rassemblement-19-12.pdf" download>Télécharger l’affiche</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== Pétition, juste sous le header ===== -->
+    <section class="petition-bloc" id="petition">
+      <div class="petition-carte">
+        <span class="icone-petition" aria-hidden="true">📝</span>
+        <div>
+          <h2>Signez la pétition</h2>
+          <p>Quatre bureaux de poste menacés de fermeture à Grenoble, dont deux le 24 décembre ! 🎄🎁🎅 Pour La Poste, le père Noël est une ordure ! Votre signature pèse, et le lien se partage en deux secondes. <strong>Nous avons déjà récolté 2500 signatures !</strong></p>
+          <a class="bouton-petition" href="https://framaforms.org/petition-pour-le-maintien-des-bureaux-de-poste-grenoblois-1791483436">Signer la pétition</a>
+          <p class="lien-brut">https://framaforms.org/petition-pour-le-maintien-des-bureaux-de-poste-grenoblois-1791483436</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Accueil : on reprend l’affiche ===== -->
+    <section class="accueil">
+      <h1>La poste ferme<br>ses bureaux !</h1>
+      <img class="photo" src="images/affiche-photo.jpg" width="1820" height="839"
+          alt="Un bureau de poste grenoblois, rideau métallique baissé et recouvert de graffitis">
+      <p class="non">Dites NON !</p>
+      <div class="bande">
+        <p>Rassemblement samedi 19/12, 10h</p>
+        <p>7 bd Maréchal Lyautey, arrêt Chavant</p>
+      </div>
+      <p class="quand">Faites passer l'info partout : <a href="docs/affiche-rassemblement-19-12.pdf" download>Télécharger l’affiche</a></p>
+    </section>
+
+    <!-- ===== Mobilisation ===== -->
+    <section class="mobilisation" id="mobilisation">
+      <div class="colonne">
+        <h2>Mobilisation <span class="emoji">📣</span></h2>
+        <p class="intro">Les prochains rendez-vous. Passez le mot, apportez une pancarte, et faites du bruit !</p>
+
+        <ul class="evenements" id="evenements">
+
+          <!-- Pour ajouter un rendez-vous, copier un bloc <li> en changeant data-date (AAAA-MM-JJTHH:MM).
+              Quand la date est passée, il disparaît tout seul de la liste. -->
+
+          <li data-date="2026-12-19T10:00">
+            <p class="quand">Samedi 19 décembre, 10h</p>
+            <h3>Rassemblement géant devant l'ancien bureau de poste de Chavant</h3>
+            <p>7 boulevard Maréchal Lyautey, arrêt de tram Chavant.</p>
+          </li>
+
+          <!--
+          <li data-date="2027-01-09T11:00">
+            <p class="quand">Samedi 9 janvier, 11h</p>
+            <h3>Prise de parole au conseil municipal</h3>
+            <p>Détails ici.</p>
+          </li>
+          -->
+        </ul>
+        <p class="vide" id="vide" hidden>Rien de prévu pour l’instant. Repassez bientôt ou écrivez-nous.</p>
+      </div>
+    </section>
+
+    <!-- ===== Les 4 bureaux ===== -->
+    <section class="bureaux colonne" id="bureaux">
+      <h2>Fermetures : 4 bureaux menacés sur Grenoble, 3 de plus dans l'agglomération !</h2>
+      <p>La Poste a annoncé vouloir "transformer" (c'est à dire supprimer dans leur langue) 7 bureaux de Poste dans l'agglomération Grenobloise d'ici fin 2027. D'abord à Grenoble les bureaux de Bajatière et Stalingrad le 24 décembre, tout un symbôle !</p>
+      <p>Ensuite les bureaux de Eaux Claires et L’Île-Verte, ainsi que Froges, et Tencin courant 2027.</p>
+      <p>
+        La Poste a le culot de considérer comme des <a href="https://localiser.laposte.fr/isere/grenoble">"points de contact"</a> les relais tabac, les bornes pick-up de colis, afin de gonfler leurs chiffres sur leur proximité des habitations. C'est une honte !</p>
+      <p>Alors que les horaires d'ouvertures ne font que se réduire, que le bâti devient de plus en plus vétuste, et qu'il devient toujours plus difficile de parler à un être humain pour envoyer un recommandé, une lettre ou un colis, La Poste décide de fermer de plus en plus de bureaux.</p>
+      <p>C'est un service public de plus qui est démembré petit à petit, pour donner toujours plus d'argent aux grands groupes privés de livraison de colis, alors même qu'il y a un boom du colis et que La Poste a fait <strong>1,160 Milliard d'Euros de bénéfices en 2025</strong>.</p>
+      <p>La Poste c'est censé être public, à nous tous, à nous toutes, pour nous tous, pour nous toutes. Faisons comprendre aux comptables de la misère en cravate que nous en avons par dessus la tête d'être méprisés ainsi !</p>
+      <h3>Nous voulons</h3>
+      <ul><li>Garder les bureaux ouverts</li>
+      <li>Un service de colis rapide et fiable</li>
+      <li>Des horaires d'ouvertures plus larges</li>
+      <li>Une rénovation des bureaux de Poste</li>
+      <li>Un lien de proximité avec les usagers, pour le courrier, les colis, le bancaire et le mobile</li>
+    </ul>
+      <p>Bref : Un service public de qualité</p>
+
+      <h3>Les fermetures prévues</h3>
+      <ul class="liste-bureaux">
+        <li class="urgent"><strong>La Bajatière</strong>15 Rue Albert Recoura 38100 Grenoble <span><span class="emoji">❗</span>Le 24 décembre 2026 ?</span></li>
+        <li class="urgent"><strong>Stalingrad</strong>48 Rue de Stalingrad 38100 Grenoble <span><span class="emoji">❗</span>Le 24 décembre 2026 ?</span></li>
+        <li><strong>L’Île-Verte</strong>38 Avenue Maréchal Randon 38000 Grenoble <span>D’ici fin 2027 ?</span></li>
+        <li><strong>Les Eaux-Claires</strong>7 Rue Docteur Schweitzer 38100 Grenoble <span>D’ici fin 2027 ?</span></li>
+        <li><strong>Froges</strong>111 Boulevard de la république 38190 Froges <span>D’ici fin 2027 ?</span></li>
+        <li><strong>Tencin</strong>Rue Principal 38570 Tencin <span>D’ici fin 2027 ?</span></li>
+        <li><strong>Charavines</strong>1035 Rue Principale 38850 Charavines <span>D’ici fin 2027 ?</span></li>
+      </ul>
+    </section>
+
+    <!-- ===== Actualités ===== -->
+    <section class="actus colonne" id="actus">
+      <h2>Actualités</h2>
+
+      <!--
+      MODÈLE D’ARTICLE (copier-coller en haut de la liste, le plus récent d’abord) :
+
+      <article>
+        <div class="time">Janvier 2027</div>
+        <h3>Titre</h3>
+        <p>Quelques lignes.</p>
+        <a class="apercu" href="https://adresse-de-l-article.fr">Lire l’article</a>
+      </article>
+
+      Le lien class="apercu" devient automatiquement une vignette (titre, image, résumé).
+      Si la vignette ne se charge pas, on peut la remplir à la main :
+      data-titre="..." data-image="..." data-desc="..."
+      -->
+
+      <article>
+        <div class="time">décembre 2026</div>
+        <h3>L’affiche du rassemblement du 19 décembre</h3>
+        <p>À imprimer, à coller chez les commerces qui soutiennent, à envoyer aux voisins. Elle renvoie vers le site et la pétition.</p>
+        <a class="pdf" href="docs/affiche-rassemblement-19-12.pdf">
+          <img src="images/affiche_small.png" alt="" width="1000" height="1414">
+          <span>Ouvrir l’affiche (PDF)</span>
+        </a>
+      </article>
+
+
+      <article>
+        <div class="time">décembre 2026</div>
+        <h3>Ces bureaux menacés de fermeture à Grenoble : Laurence Ruffin demande à La Poste de faire marche arrière</h3>
+        <p>Contactée, la maire de Grenoble Laurence Ruffin annonce s’opposer à ces fermetures. « Derrière chaque bureau de poste, il y a des habitants, des besoins quotidiens, des démarches essentielles et parfois des personnes qui n’ont pas d’autre solution pour accéder à un service bancaire de proximité. »
+
+    L’élue balaie d’un revers de main « les solutions alternatives proposées par La Poste », qui ne garantissent pas l’accès à l’ensemble des services, notamment bancaires, ni toujours la confidentialité et l’accompagnement humain nécessaires.
+
+    Laurence Ruffin demande donc à La Poste de renoncer à ces fermetures et assure « être prête à travailler » avec l’opérateur pour construire des réponses adaptées aux besoins des Grenoblois.  <strong>La mobilisation paie, on continue !</strong></p>
+        <a class="carte" href="https://actu.fr/auvergne-rhone-alpes/grenoble_38185/ces-bureaux-menaces-de-fermeture-a-grenoble-laurence-ruffin-demande-a-la-poste-de-faire-marche-arriere_65121008.html" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://static.actu.fr/uploads/2026/11/la-poste-toulouse-logo-gl-960x640.jpg"><div><small>actu.fr</small><b>Ces bureaux menacés de fermeture à Grenoble : Laurence Ruffin demande à La Poste de faire marche arrière</b><span>Contactée, la maire de Grenoble Laurence Ruffin annonce s’opposer à ces fermetures. [...] L’élue balaie d’un revers de main « les solutions alternatives proposées par La Poste » [...] Laurence Ruffin demande donc à La Poste de renoncer à ces fermetures et assure « être prête à travailler » avec l’opérateur pour construire des réponses adaptées aux besoins des Grenoblois.</span></div></a>
+      </article>
+
+
+      <article>
+        <div class="time">décembre 2026</div>
+        <h3>Communiqué : La Poste, Indecosa-CGT soutient les mobilisations contre la fermeture des bureaux</h3>
+        <p>Selon des documents internes révélés par la presse (Mediapart), La Poste prévoit la fermeture ou la transformation de 441 bureaux supplémentaires d’ici fin 2027.
+
+    Sur les 17 325 points de contact recensés fin 2025, il y a seulement 6 455 bureaux de poste mais combien de plein exercice et ouverts de manière pérenne ? Contrairement aux relais commerçants, qui comble de l’absurdité peuvent se voir financer par des fonds publics pour la mission d’aménagement du territoire, ces bureaux de poste qui incarnent la présence postale avec des postiers formés sont indispensables : ils garantissent l’accès aux services bancaires complets, aux opérations courrier/colis spécifiques et aux démarches professionnelles.
+    Indecosa-CGT soutient toutes les mobilisations citoyennes pour la défense du service public postal.
+
+    À ce titre, l’association appelle à rejoindre le rassemblement organisé par le collectif « J’aime ma Poste » le samedi 19 décembre à 10h à Grenoble, pour protester contre la fermeture de 4 bureaux locaux (dont 2 prévues dès le 24 décembre). <strong>La mobilisation paie, on continue !</strong></p>
+        <a class="carte" href="https://www.indecosa.fr/mobilisation-contre-la-fermeture-des-bureaux-de-poste/" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://www.indecosa.fr/wp-content/uploads/2024/07/Depositphotos_452780568_XL-2048x1366.jpg"><div><small>indecosa.fr</small><b>Communiqué : La Poste, Indecosa-CGT soutient les mobilisations contre la fermeture des bureaux</b><span>Sur les 17 325 points de contact recensés fin 2025, il y a seulement 6 455 bureaux de poste mais combien de plein exercice et ouverts de manière pérenne ? Contrairement aux relais commerçants [...] ces bureaux de poste [...] sont indispensables : ils garantissent l’accès aux services bancaires complets, aux opérations courrier/colis spécifiques et aux démarches professionnelles.</span></div></a>
+      </article>
+
+      <article>
+        <div class="time">décembre 2026</div>
+        <h3>Grenoble. Les unions de quartier opposées à la fermeture de bureaux de poste</h3>
+        <p>Le comité de liaison des unions de quartier de Grenoble s’associe aux initiatives du collectif J’aime ma poste pour s’opposer à quatre nouvelles fermetures de bureaux de poste. Dans un courrier adressé à la préfète de l’Isère, aux parlementaires, à Laurence Ruffin et Guillaume Lissy, respectivement maire de Grenoble et président de Grenoble Alpes métropole, le CLUQ demande l’organisation d’une table ronde pour définir des solutions de maintien en activité de ces établissements. Un rassemblement est prévu le 19 décembre à 10 heures à l’ancien bureau de Chavant à Grenoble. <strong>Enfin, les choses commencent à bouger !</strong></p>
+        <a class="carte" href="https://travailleur-alpin.fr/2026/12/02/grenoble-les-unions-de-quartier-opposees-a-la-fermeture-de-bureaux-de-poste/" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://travailleur-alpin.fr/wp-content/uploads/2026/11/Jaime-ma-poste.jpg"><div><small>travailleur-alpin.fr</small><b>Grenoble. Les unions de quartier opposées à la fermeture de bureaux de poste - Travailleur alpin</b><span>Dans un cour­rier adres­sé à la pré­fète de l’Isère, aux par­le­men­taires, à Lau­rence Ruf­fin et Guillaume Lis­sy, res­pec­ti­ve­ment maire de Gre­noble et pré­sident de Gre­noble Ales métro­pole, le Comi­té de liai­son des unions de quar­tier de Gre­noble (CLUQ) indique s’associer aux ini­tia­tives du col­lec­tif «&nbsp;J’aime ma poste&nbsp;» pour s’opposer à la déci­sion de la Poste […]</span></div></a>
+
+        <a class="pdf" href="docs/courrier_poste_elus.pdf">
+          <span>Lire la lettre du CLUQ (PDF)</span>
+        </a>
+      </article>
+
+      <article>
+        <div class="time">novembre 2026</div>
+        <h3>Grenoble : les bureaux de poste de la Bajatière et de Stalingrad fermeraient le 24 décembre</h3>
+        <p>Les usagers de la Bajatière devraient se rendre, à près de 2 kilomètres, aux bureaux de l'avenue Jean-Perrot ou de l'avenue Albert-Ier-de-Belgique. Pour les usagers de Stalingrad, le bureau le plus proche serait celui du boulevard Maréchal-Foch, à environ un kilomètre. <strong>La contradiction de La Poste se lit sur l'image "+ proche, + vert". Ils se foutent de nous.</strong></p>
+        <a class="carte" href="https://www.grenoblemag.com/article/3751/grenoble-les-bureaux-de-poste-de-la-bajatiere-et-de-stalingrad-fermeront-le-24-decembre" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://www.grenoblemag.com/media/images/6b05a389713d6-41338665901-c6a7e3f9ee-o.jpg"><div><small>grenoblemag.com</small><b>Grenoble : La Poste fermera ses bureaux de la Bajatière et de Stalingrad le 24 décembre au soir. Le collectif J’aime ma poste appelle à un rassemblement.</b><span>La Poste a confirmé la fermeture, le 24 décembre au soir, de ses bureaux grenoblois de la Bajatière et de Stalingrad. Pour quatre autres bureaux de l'Isère, dont deux à Grenoble, aucune décision n'est encore actée. Un collectif appelle à se mobiliser.</span></div></a>
+        <a class="carte" href="https://www.placegrenet.fr/2026/11/28/la-fermeture-des-bureaux-de-poste-stalingrad-et-bajatiere-de-grenoble-confirmee-le-collectif-jaime-ma-poste-appelle-a-se-mobiliser/695170" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://www.placegrenet.fr/wp-content/uploads/2023/03/GreveReconductibleFacteursChavantCreditJoelKermabon-1.jpg"><div><small>placegrenet.fr</small><b>La fermeture des bureaux de poste Stalingrad et Bajatière de Grenoble confirmée, le collectif "j'aime ma poste" appelle a se mobiliser</b><span>Les bureaux de poste Bajatière et Stalingrad de Grenoble fermeront définitivement leurs portes le 24 décembre 2026, tandis que le sort de plusieurs autres reste en suspens. Deux ans après la fermeture du bureau Alsace-Lorraine, le collectif J’aime ma poste à Grenoble appelle de nouveau à la mobilisation, avec un rassemblement prévu le 19 décembre, avec le soutien de la maire de Grenoble, Laurence Ruffin.</span></div></a>
+
+        <!--<a class="apercu" href="https://www.placegrenet.fr/2026/11/28/la-fermeture-des-bureaux-de-poste-stalingrad-et-bajatiere-de-grenoble-confirmee-le-collectif-jaime-ma-poste-appelle-a-se-mobiliser/695170">Lire sur Place Grenet</a>-->
+      </article>
+
+        <article>
+        <div class="time">novembre 2026</div>
+        <h3>À Bourg-en-Bresse, la grande poste a fait peau neuve</h3>
+        <p>Le grand bureau de poste de Bourg-en-Presse a été inauguré après une rénovation complète de près de trois mois. Près de 320 000€ ont été investis pour moderniser l'établissement, améliorer l'accueil des clients et offrir aux équipes un cadre de travail plus adapté aux postières et postiers de ce bureau. Ce chantier s'est inscrit dans une réorganisation plus large de l'immeuble, qui abritait auparavant l'ancienne direction départementale de La Poste dans l'Ain, désormais centralisée à Lyon. Le départ des activités de courrier et de colis, la restitution de surfaces et la vente de certains étages par La Poste Immobilier ont conduit à repenser l'organisation de l'ensemble du site. [...] Pour La Poste, cette rénovation traduit son engagement de proximité à Bourg-en-Bresse. Le bureau reste un lieu où les habitants peuvent trouver un service, un conseil et un interlocuteur, alors même que les usages numériques continuent de se développer. <strong>À quand une telle rénovation dans les petits bureaux de Grenoble ? </strong></p>
+        <a class="carte" href="https://www.lavoixdelain.fr/bourg-la-grande-poste-a-fait-peau-neuve/?uid=vpid&q_ressource_uri=https://www.lavoixdelain.fr/bourg-la-grande-poste-a-fait-peau-neuve/" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://www.lavoixdelain.fr/wp-content/uploads/2026/11/1000-8-600x450.jpg"><div><small>www.lavoixdelain.fr</small><b>À Bourg-en-Bresse, la grande poste a fait peau neuve</b><span>Près de 320 000€ ont été investis pour moderniser l'établissement, améliorer l'accueil des clients et offrir aux équipes un cadre de travail plus adapté aux postières et postiers de ce bureau.</span></div></a>
+      </article>
+
+
+        <article>
+        <div class="time">novembre 2026</div>
+        <h3> Dans cette commune de la Sarthe, la moitié des habitants se mobilisent pour sauver le bureau de La Poste </h3>
+        <p>Ce vendredi 27 novembre 2026, habitants, commerçants, élus et syndicats se sont rassemblés devant le bureau de La Poste de Malicorne-sur-Sarthe pour protester contre son projet de fermeture.
+
+    Soutenus par le maire Marc Trentepohl et la députée Élise Leboucher, les participants ont appelé à signer la pétition lancée par le collectif Association de veille et d’entente citoyenne (AVEC), qui dépasse déjà les 750 signatures, soit près de la moitié de la population. [...]
+
+    « Il est temps de rappeler à La Poste sa mission de service public, a-t-il été ajouté. Supprimer ce bureau ce serait isoler les personnes âgées et à mobilité réduite, et un coup porté aux commerces ! »
+
+    De son côté, La Poste affirme s’être engagée dans « une concertation avec la mairie de Malicorne-sur-Sarthe concernant l’évolution de son offre de services dans la commune. L’objectif est de maintenir durablement un service postal de proximité utile aux habitants, en recherchant avec la municipalité la solution la plus adaptée aux besoins du territoire. »
+
+    Alors que les discussions se poursuivent, Marc Trentepohl a d’ores et déjà écarté une piste : le maire a affirmé ce vendredi ne pas souhaiter la création d’une agence postale communale, jugeant le coût financier trop lourd pour le budget de Malicorne-sur-Sarthe.
+    <strong>À chaque fois c'est la même histoire, un chantage à la fermeture pour seule issue incertaine la création d'un bureau de poste amoindri financé par la mairie !</strong></p>
+        <a class="carte" href="https://actu.fr/pays-de-la-loire/malicorne-sur-sarthe_72179/dans-cette-commune-de-la-sarthe-la-moitie-des-habitants-se-mobilisent-pour-sauver-le-bureau-de-la-poste_65111818.html" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://static.actu.fr/uploads/2026/11/b4ff0697890b648ff0697890b2cff0v-960x640.jpg"><div><small>actu.fr</small><b> Dans cette commune de la Sarthe, la moitié des habitants se mobilisent pour sauver le bureau de La Poste </b><span> Habitants, élus et syndicats se sont rassemblés ce vendredi 27 novembre 2026 devant le bureau de La Poste de Malicorne-sur-Sarthe pour lutter contre sa fermeture annoncée. </span></div></a>
+      </article>
+
+      <article>
+        <div class="time">novembre 2026</div>
+        <h3>Positionnement de Laurence Ruffin, Maire de Grenoble, au conseil municipal du 10/11</h3>
+        <p>« Nous voulons également dire notre attachement à un service de proximité :
+    c'est le sens de la mobilisation du collectif "J'aime ma Poste",
+    portée depuis de nombreuses années sur Grenoble.
+    J'ai eu l'occasion d'affirmer auprès de La Poste
+    le rôle structurant que les bureaux de poste
+    jouent dans les territoires.
+    Leur place est fondamentale
+    dans le quotidien des habitants afin de garantir
+    un accès aux services bancaires, ainsi qu'au service public universel
+    du courrier et des colis.
+    Au-delà des services postaux, la mission qu'elle remplit
+    reste un service de proximité auquel les habitants sont attachés.
+    Nous soutenons cette mobilisation et défendons la présence
+    du bureau dans l'ensemble des quartiers de notre ville,
+    parce que La Poste incarne la proximité, la solidarité et le lien humain.» <strong>Depuis, grâce à notre mobilisation, Laurence Ruffin a envoyé une lettre à La Poste pour manifester son opposition à la fermeture des bureaux. </strong></p>
+
+        <a class="carte" href="https://youtu.be/YR3CJFILU70?si=eVxwUdXo1nxJeqWt&t=725" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://img.youtube.com/vi/YR3CJFILU70/sddefault.jpg"><div><small>youtube.com</small><b>Conseil Municipal Ville de Grenoble du 10 novembre 2026 (lien Youtube)</b><span>Prise de parole de la maire de Grenoble Laurence Ruffin au sujet des bureaux de poste (à 12:05)</span></div></a>
+      </article>
+
+      <article>
+        <div class="time">novembre 2026</div>
+        <h3>À Lyon, un collectif pour défendre les bureaux de poste menacés de fermeture</h3>
+        <p>Baisse de fréquentation, nouvelle approche du quotidien et des services… À Lyon, cinq bureaux de poste seraient menacés de fermeture. Un collectif de défense de ces services de proximité s’est formé dans le 8e arrondissement afin de faire changer la donne. <strong>Nous ne sommes pas seuls, plusieurs collectifs se mobilisent en France !</strong></p>
+        <a class="carte" href="https://www.leprogres.fr/economie/2026/11/26/un-collectif-pour-defendre-les-bureaux-de-poste-menaces-de-fermeture" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://cdn-s-www.leprogres.fr/images/72BC5BD6-785D-46B8-A25B-1BE7A5353851/FB1200/photo-1795716598.jpg"><div><small>leprogres.fr</small><b>Lyon 8e. Un collectif pour défendre les bureaux de poste menacés de fermeture</b><span>Baisse de fréquentation, nouvelle approche du quotidien et des services… À Lyon, cinq bureaux de poste seraient menacés de fermeture. Un collectif…</span></div></a>
+      </article>
+
+      <article>
+        <div class="time">novembre 2026</div>
+        <h3>Les partis de gauche s’en mêlent</h3>
+        <p>Neuf partis de gauche se mobilisent contre la fermeture des quatre bureaux. À l’échelle du pays, 471 bureaux seraient concernés. <strong>Depuis, certains partis de droite défendent le maintien de la poste. Un début de prise de conscience ? Il faudrait qu'ils en touchent un mot au président du conseil départemental de l'Isère.</strong></p>
+        <a class="carte" href="https://www.lyonmag.com/article/155035/grenoble-neuf-partis-de-gauche-se-mobilisent-contre-la-fermeture-de-quatre-bureaux-de-poste" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://www.lyonmag.com/media/images/thumb/960x540_6afee868aef98-39562414650-ae64821d27-o-1.jpg"><div><small>lyonmag.com</small><b>Grenoble :  neuf partis de gauche se mobilisent contre la fermeture de quatre bureaux de poste.</b><span>Neuf partis et mouvements de gauche apportent leur soutien au collectif "J'aime ma poste", qui s'oppose à la fermeture envisagée de quatre bureaux de poste grenoblois. Une pétition circule et les opposants défilent ce jeudi 5 novembre.</span></div></a>
+      </article>
+
+      <article>
+        <div class="time">octobre/novembre 2026</div>
+        <h3>Au conseil départemental, la majorité de droite complètement hors sol par rapport aux fermetures</h3>
+        <p>Suite aux annonces du groupe La Poste, le groupe d'opposition de gauche UGES a souhaité porté un vœu demandant le maintien des sept bureaux de poste menacés de fermeture ou de transformation en Isère, ainsi qu’une véritable concertation avec les usagers, les personnels et les élus locaux. Il appelle également La Poste à garantir ses missions de service public et l’État à rétablir leur compensation financière. La majorité départementale a refusé ce vœu, qualifiant la défense des bureaux de poste d'un « combat d’arrière garde » (paroles du président du Conseil Départemental à la séance du 13/11/2026, de 2:27:25 à 2:27:55). </p>
+        <p>	Page 9/16 du procès verbal :<br>
+    -------------<br>
+    (...)<br>
+    "M. Barbier (président LR du département, NDLR) annonce que 3 vœux ont été déposés par les groupes d'Opposition. Ces vœux
+    seront portés à connaissance de l'ensemble des conseillers départementaux mais ne feront
+    l'objet ni de débat, ni de vote. conformément au règlement intérieur qui l'autorise. Il justifie
+    cette décision pour les raisons suivantes :<br>
+    (...)<br>
+    - concernant le VŒU « Pour le maintien de la présence postale en Isère 8 agences
+    postales se trouvent sur la ville de Grenoble, il invite par conséquent Mme Germain à
+    déposer son vœu auprès de la Ville de Grenoble pour plus d'efficacité ;
+    (...)"</p>
+    <p><strong>Nous vous laissons apprécier ce mépris du président LR du conseil départemental, en particulier pour les bureaux de poste de Tencin, Froges et Charavines. Une petite mobilisation devant le conseil départemental pourrait peut-être lui remettre les pendules à l'heure ?</strong></p>
+        <a class="carte" href="https://www.uges-isere.fr/index.php/2026/10/16/voeu-pour-le-maintien-de-la-presence-postale-en-isere/" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://www.uges-isere.fr/wp-content/uploads/2026/10/Agence_postale_communale_St_Cyr_Menthon_3-1280x800.jpg"><div><small>uges-isere.fr</small><b>Vœu pour le maintien de la présence postale en Isère</b><span>Suite aux annonces du groupe La Poste, le groupe UGES a souhaité porté un vœu demandant le maintien des sept bureaux de poste menacés de fermeture [...] ainsi qu’une véritable concertation [...]. Nous appelons également La Poste à garantir ses missions de service public et l’État à rétablir leur compensation financière.</span></div></a>
+        <a class="pdf" href="docs/proces-verbal-seance-publique-du-16-octobre-2026.pdf">Procès verbal du 16 Octobre 2026</a><br>
+        <a class="carte" href="https://www.isere.fr/publications-legales/deliberations-proces-verbaux" target="_blank" rel="noopener"><img class="logo-ext" alt="" loading="lazy" src="https://www.isere.fr/sites/default/files/2025-05/logo-isere.svg
+    "><div><small>isere.fr</small><b>Délibérations et procès verbaux</b><span>Retrouvez toutes les délibérations et les procès-verbaux du Département de l'Isère.</span></div></a>
+      </article>
+
+      <article>
+        <div class="time">septembre 2026</div>
+        <h3>Quatre bureaux grenoblois sur la liste</h3>
+        <p>Force ouvrière alerte : sept bureaux isérois pourraient être transformés d’ici fin 2027, dont l’Île-Verte, la Bajatière, les Eaux-Claires et Stalingrad. Les deux derniers pourraient passer avant la fin 2026.</p>
+        <a class="carte" href="https://www.lyonmag.com/article/155021/la-poste-sept-bureaux-menaces-de-transformation-en-isere-dont-quatre-a-grenoble" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://www.lyonmag.com/media/images/thumb/960x540_6afeec5b6d0a4-31650674461-1045572a46-o.jpg"><div><small>lyonmag.com</small><b>La Poste : sept bureaux menaces de transformation en Isère dont quatre à Grenoble</b><span>Selon le syndicat Force ouvrière, sept bureaux de poste de l'Isère pourraient être transformés en points de contact ou en agences communales d'ici fin 2027. Quatre se trouvent à Grenoble. La Poste n'a pas encore précisé son calendrier.</span></div></a>
+      </article>
+
+      <article>
+        <div class="time">septembre 2026</div>
+        <h3>471 bureaux visés, La Poste se défend</h3>
+        <p>Selon SUD-PTT, 471 bureaux de plein exercice vont passer en agences communales ou relais commerçants. <strong>Le groupe La Poste conteste le mot de fermeture, ayant oublié ce que signifie être un bureau de poste.</strong></p>
+        <a class="carte" href="https://www.moneyvox.fr/actu/110523/la-poste-les-syndicats-s-inquietent-de-nouvelles-fermetures-de-bureaux-le-groupe-s-en-defend" target="_blank" rel="noopener"><img alt="" loading="lazy" src="https://assets.moneyvox.fr/image/upload/f_auto,q_auto,c_auto,w_1024,ar_16:9/illustrations/20250620_016508_1"><div><small>lyonmag.com</small><b>La Poste : les syndicats s'inquiètent de nouvelles fermetures de bureaux, le groupe s'en défend</b><span>Les syndicats de La Poste s'inquiètent de nouvelles fermetures de bureaux et d'un « abandon des territoires » dans le cadre du plan stratégique du groupe à l'horizon 2031, ce dont l'entreprise publique se défend.</span></div></a>
+      </article>
+
+      <article>
+        <div class="time">2023 - 2026</div>
+        <h3>Le contrat de présence postale territorial</h3>
+        <p>Pour La Poste, tout va bien dans le meilleur des mondes, avec son contrat de présence postale territorial. Dans la catégorie humour, mettez-vous dans les oreilles une musique de cirque et lisez la section "Garantir un service public de qualité à tous les Français", en comparaison avec la réalité, rires jaunes et consternation garantis ! Un contrat c'est bien, le respecter, c'est mieux.</p>
+        <a class="carte" href="https://www.lapostegroupe.com/fr/le-contrat-de-presence-postale-territoriale-2023-2025" rel="noopener"><img class="logo-ext" alt="" loading="lazy" src="http://www.lapostegroupe.com/assets/media/le-groupe-laposte/8312d45c-311b-4dab-aee5-12b140882197_Logo.svg"><div><small>lapostegroupe.com</small><b>Le contrat de présence postale territoriale 2023–2025</b><span>Le sixième contrat de présence postale territoriale a été signé le 15 février 2023 par l’État, l’AMF et La Poste pour la période 2023-2025. Ce contrat prend fin le 31 décembre 2025. Le décret [...] prévoit la possibilité d’une tacite reconduction par période d’un an. Les trois signataires ont décidé de reconduire le contrat jusqu’au 31 décembre 2026.</span></div></a>
+        <a class="carte" href="https://www.amf.asso.fr/documents-contrat-presence-postale-territoriale-2023-2025/41572" rel="noopener"><img alt="" loading="lazy" src="https://medias.amf.asso.fr/thumbmails/A201800_911288503e09c590cb5543208da9ebe5.jpg"><div><small>amf.asso.fr</small><b>Contrat de présence postale territoriale 2023-2025</b><span>L’Etat, l’association des maires de France et des présidents d’intercommunalité et le groupe la poste signent le contrat de présence postale territoriale 2023-2025</span></div></a>
+      </article>
+    </section>
+
+    <!-- ===== Photo ===== -->
+    <section class="galerie colonne" aria-label="Photos">
+      <figure class="une">
+        <img src="images/manifestation.jpg" width="1800" height="1288" loading="lazy"
+            alt="Manifestants sous la pluie tenant une banderole jaune : « 4 bureaux de poste en danger à Grenoble, sauvons-les ! »">
+        <figcaption>Manifestation à Grenoble contre la fermeture des quatre bureaux. Photo : Manuel Pavard, Place Gre’net.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== Idées ===== -->
+    <section class="idees colonne" id="idees">
+      <h2>Envoyez-nous vos idées</h2>
+      <p>Une idée d'action, un slogan, un contact du quartier, un témoignage : écrivez-nous, on lit tout.</p>
+      <!-- À CHANGER : l’adresse mail dédiée -->
+      <a class="bouton" href="mailto:idees@exemple.org?subject=Mon%20id%C3%A9e%20pour%20la%20mobilisation">idees@exemple.org</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Site citoyen, sans lien avec La Poste. Les chiffres cités viennent de la presse et des syndicats, avec leurs liens.</p>
+  </footer>
+  </body>
+</html>

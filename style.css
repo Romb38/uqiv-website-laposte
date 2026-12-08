@@ -1,0 +1,179 @@
+/* Feuille de style : tout est en rem, la taille de base grandit avec l’écran (du petit mobile jusqu’au 4K) */
+:root { --noir:#000; --gris:#e8e8e8; --jaune:#fddb00; --papier:#fff; }
+* { box-sizing: border-box; }
+html { font-size: clamp(16px, 0.4vw + 11px, 28px); scroll-behavior: smooth; }
+body { margin:0; background:var(--papier); color:var(--noir); font-family: Georgia, "Times New Roman", serif; line-height:1.55; }
+img { max-width:100%; height:auto; display:block; }
+a { color:inherit; }
+a:focus-visible { outline:3px solid var(--noir); outline-offset:3px; background:var(--jaune); }
+
+h1, h2, .non, .bande p, .logo { font-family: Anton, Impact, "Arial Narrow", sans-serif; font-weight:400; line-height:1.05; }
+h2 { font-size:2.4rem; margin:0 0 1rem; }
+h3 { font-family: Helvetica, Arial, sans-serif; margin:.2rem 0 .4rem; font-size:1.25rem; }
+.colonne { max-width:62rem; margin:0 auto; padding:3.5rem 1.2rem; }
+
+.bandeau { background:var(--noir); color:var(--jaune); text-align:center; padding:.5rem 1rem; font:700 .95rem Helvetica, Arial, sans-serif; }
+
+.entete { display:flex; flex-wrap:wrap; gap:.8rem 2rem; justify-content:space-between; align-items:center; padding:.9rem 1.2rem; border-bottom:5px solid var(--noir); max-width:80rem; margin:0 auto; }
+.logo { text-decoration:none; font-size:1.3rem; }
+.entete nav { display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; font:700 1rem Helvetica, Arial, sans-serif; }
+
+/* Accueil, calqué sur l’affiche */
+.accueil { max-width:80rem; margin:0 auto; text-align:center; padding-top:1.5rem; }
+.accueil h1 { font-size:clamp(2.6rem, 9vw, 7rem); margin:0 0 1rem; padding:0 .5rem; }
+.photo { width:100%; border-top:5px solid var(--noir); border-bottom:5px solid var(--noir); }
+.non { font-size:clamp(4rem, 17vw, 13rem); margin:0; padding:.1em 0; }
+.bande { background:var(--gris); border-top:5px solid var(--noir); border-bottom:5px solid var(--noir); padding:1rem .8rem; }
+.bande p { margin:0; font-size:clamp(1.4rem, 4.2vw, 3rem); }
+.petition { font:1.1rem Helvetica, Arial, sans-serif; margin:1.2rem 1rem 0; }
+.petition a { font-weight:700; }
+
+/* Mobilisation : le seul aplat de couleur du site */
+.mobilisation { background:var(--jaune); border-top:5px solid var(--noir); border-bottom:5px solid var(--noir); margin-top:2rem; }
+.mobilisation .colonne { padding-top:2.5rem; padding-bottom:2.5rem; }
+.intro { font-size:1.1rem; margin-top:0; }
+.evenements { list-style:none; margin:1.5rem 0 0; padding:0; display:grid; gap:1rem; }
+.evenements li { background:var(--papier); border:3px solid var(--noir); padding:1rem 1.2rem; }
+.evenements p { margin:0; }
+.quand { font:700 1rem Helvetica, Arial, sans-serif; }
+.vide { font-weight:700; }
+
+/* Bureaux */
+.liste-bureaux { list-style:none; padding:0; margin:1.5rem 0 0; border-top:3px solid var(--noir); }
+.liste-bureaux li { display:flex; flex-wrap:wrap; gap:.2rem 1rem; padding:.8rem 0; border-bottom:1px solid var(--noir); }
+.liste-bureaux strong { font-family:Helvetica, Arial, sans-serif; min-width:11rem; }
+.liste-bureaux span { margin-left:auto; font:700 .95rem Helvetica, Arial, sans-serif; }
+/*.liste-bureaux .urgent span { background:var(--noir); color:var(--jaune); padding:0 .5rem; }*/
+
+/* Actualités */
+.actus article { padding:1.6rem 0; border-top:3px solid var(--noir); }
+.actus .time { font:.9rem Helvetica, Arial, sans-serif; color:#444; }
+.actus p { margin:.3rem 0 .8rem; }
+.pdf { display:inline-flex; align-items:center; gap:1rem; text-decoration:none; border:2px solid var(--noir); padding:.6rem; font:700 1rem Helvetica, Arial, sans-serif; }
+.pdf img { width:5rem; border:1px solid #999; }
+.pdf:hover span { text-decoration:underline; }
+/* vignette générée par script.js */
+.carte { display:grid; grid-template-columns: 11rem 1fr; border:2px solid var(--noir); text-decoration:none; background:var(--gris); }
+.carte .logo-ext { object-fit:fill; }
+.carte img { width:100%; height:100%; object-fit:cover; min-height:7rem; }
+.carte div { padding:.7rem 1rem; font-family:Helvetica, Arial, sans-serif; }
+.carte b { display:block; }
+.carte small { display:block; color:#444; margin-bottom:.3rem; }
+.carte:hover b { text-decoration:underline; }
+
+/* Photos */
+.photos { display:grid; grid-template-columns:repeat(auto-fit, minmax(14rem, 1fr)); gap:1rem; }
+.photos figure { margin:0; }
+.photos img { width:100%; aspect-ratio:4/3; object-fit:cover; border:3px solid var(--noir); filter:grayscale(1); }
+.credit { font:.9rem Helvetica, Arial, sans-serif; margin-top:.8rem; }
+
+/* Idées */
+.idees { border-top:5px solid var(--noir); }
+.bouton { display:inline-block; background:var(--noir); color:var(--jaune); padding:.7rem 1.3rem; font:700 1.1rem Helvetica, Arial, sans-serif; text-decoration:none; }
+.bouton:hover { background:var(--jaune); color:var(--noir); outline:3px solid var(--noir); }
+
+footer { background:var(--gris); padding:1.5rem 1.2rem; text-align:center; font:.9rem Helvetica, Arial, sans-serif; }
+footer p { max-width:50rem; margin:0 auto; }
+
+@media (max-width: 600px) {
+  .carte { grid-template-columns: 1fr; }
+  .carte img { height:9rem; }
+  .liste-bureaux span { margin-left:0; }
+  h2 { font-size:2rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+
+/* ===== Couleurs, deuxième passe : plus de jaune ===== */
+:root { --creme:#fefbe9; }
+body { background:var(--creme); }
+a { color:var(--noir); }
+.logo, .entete nav a, .non { color:var(--noir); }
+.entete { background:var(--jaune); max-width:none; padding-left:max(1.2rem, calc(50% - 40rem)); padding-right:max(1.2rem, calc(50% - 40rem)); }
+.bande { background:var(--jaune); }
+.mobilisation { background:var(--noir); color:#fff; }
+.mobilisation h2 { color:var(--jaune); }
+.mobilisation .evenements li { color:var(--noir); background:var(--creme); border-color:var(--jaune); }
+.mobilisation a:focus-visible { outline-color:var(--jaune); }
+.vide { color:#fff; }
+/*.liste-bureaux .urgent span { background:var(--noir); color:#fff; }*/
+.liste-bureaux .urgent { background:var(--jaune); padding-left:.6rem; padding-right:.6rem; }
+.actus article { border-top-color:var(--noir); }
+.idees { background:var(--jaune); max-width:none; padding-left:max(1.2rem, calc(50% - 31rem)); padding-right:max(1.2rem, calc(50% - 31rem)); }
+.bouton { background:var(--noir); color:#fff; }
+.bouton:hover { background:var(--creme); color:var(--noir); outline-color:var(--noir); }
+.carte { background:#fff; }
+footer { background:var(--noir); color:var(--jaune); }
+
+/* ===== En-tête : le bandeau « J’aime ma poste à Grenoble ! » refait en texte, net à toutes les tailles ===== */
+:root { --jaune:#ffe41a; }
+.entete { flex-direction:column; align-items:center; text-align:center; gap:1rem; padding-top:1.6rem; padding-bottom:1rem; }
+.collectif { display:block; max-width:46rem; text-decoration:none; color:var(--noir); }
+.collectif .gros { display:block; font:700 clamp(1.8rem, 6.2vw, 3.6rem)/1.1 sans-serif; text-transform:uppercase; letter-spacing:.005em; }
+.collectif .petit { display:block; margin-top:.8rem; font:600 clamp(.75rem, 1.9vw, 1.05rem)/1.45 "Josefin Sans", "Trebuchet MS", "Segoe UI", sans-serif; text-transform:uppercase; letter-spacing:.1em; }
+.entete nav { justify-content:center; }
+.entete nav a { color:var(--noir); }
+
+/* Photo de la manifestation : en couleur, la banderole jaune est le sujet */
+.galerie .une { margin:0; }
+.galerie .une img { width:100%; height:auto; border:5px solid var(--noir); }
+.galerie figcaption { font:.9rem Helvetica, Arial, sans-serif; margin-top:.6rem; }
+
+/* ===== Mobilisation mise en avant, bande du rassemblement en crème ===== */
+.bande { background:var(--creme); }
+
+.bandeau { display:block; text-decoration:none; }
+.bandeau:hover { text-decoration:underline; }
+.entete nav a.alerte { background:var(--noir); color:var(--jaune); padding:.25rem .9rem; }
+
+.mobilisation { background:var(--jaune); color:var(--noir); border-top:0; border-bottom:0; margin-top:2.5rem; }
+.mobilisation .colonne { padding-top:3.2rem; padding-bottom:3.5rem; }
+.mobilisation h2 { color:var(--noir); font-size:clamp(3rem, 8vw, 5.5rem); margin-bottom:.6rem; }
+.mobilisation .intro { font-size:1.3rem; font-weight:700; font-family:Helvetica, Arial, sans-serif; }
+.mobilisation .evenements li { background:#fff; color:var(--noir); border:4px solid var(--noir); box-shadow:.5rem .5rem 0 var(--noir); padding:1.2rem 1.5rem; }
+.mobilisation .quand, .accueil .quand { font:400 clamp(1.8rem, 4.5vw, 2.8rem)/1.1 Anton, Impact, "Arial Narrow", sans-serif; }
+.mobilisation h3 { font-size:1.5rem; }
+.mobilisation .vide { color:var(--noir); }
+.mobilisation a:focus-visible { outline-color:var(--noir); }
+
+/* ===== Ambre à la place du noir en haut ; œillets de banderole à la place des rayures ===== */
+:root { --ambre:#ffb703; --ambre-fonce:#d97a00; --roux:#b8420a; }
+
+.bandeau { background:var(--ambre); color:var(--noir); border-bottom:3px solid var(--noir); }
+.entete nav a.alerte { background:var(--ambre); color:var(--noir); border:2px solid var(--noir); }
+.entete nav a.alerte:hover { background:#fff; }
+
+/* bande de banderole : un ourlet cousu avec des œillets réguliers (le trou laisse voir le fond de la page) */
+.mobilisation::before, .mobilisation::after { content:""; display:block; height:2.8rem; background-color:var(--jaune);
+  background-image:radial-gradient(circle at center, var(--creme) 0 .4rem, #a8a29e .41rem .58rem, #6b645e .59rem .66rem, transparent .68rem);
+  background-size:3.4rem 100%; background-repeat:repeat-x; background-position:center; }
+.mobilisation::before { border-bottom:2px dashed var(--roux); }
+.mobilisation::after { border-top:2px dashed var(--roux); }
+
+.mobilisation .evenements li { box-shadow:.5rem .5rem 0 var(--ambre-fonce); }
+.mobilisation .quand, .accueil .quand { color:var(--roux); }
+
+/* ===== Nav alignée, émojis non soulignés, bloc pétition ===== */
+.entete nav { align-items:center; }
+.emoji { display:inline-block; text-decoration:none; font-style:normal; }
+.mobilisation h2 .emoji { font-size:.75em; margin-left:.15em; }
+
+.petition-bloc { padding:2rem 1.2rem 0; }
+.petition-carte { max-width:62rem; margin:0 auto; background:#fff; border:4px solid var(--noir); box-shadow:.5rem .5rem 0 var(--ambre-fonce);
+  display:grid; grid-template-columns:9rem 1fr; gap:1.5rem; align-items:center; padding:1.3rem 1.5rem; }
+.petition-carte img { width:100%; height:auto; border:2px solid var(--noir); }
+.petition-carte h2 { font-size:clamp(2rem, 5vw, 3.2rem); margin:0 0 .4rem; }
+.petition-carte p { margin:0 0 1rem; }
+.bouton-petition { display:inline-block; background:var(--ambre); color:var(--noir); border:3px solid var(--noir); padding:.65rem 1.5rem;
+  font:700 1.25rem Helvetica, Arial, sans-serif; text-decoration:none; }
+.bouton-petition:hover { background:var(--jaune); }
+.petition-carte .lien-brut { font:.9rem Helvetica, Arial, sans-serif; margin:.7rem 0 0; }
+@media (max-width: 600px) {
+  .petition-carte { grid-template-columns:1fr; text-align:center; justify-items:center; }
+  .petition-carte img { width:8rem; }
+}
+
+/* ===== Pétition : un emoji à la place du QR ; étiquettes des bureaux centrées ===== */
+.icone-petition { display:block; font-size:5.5rem; line-height:1; text-align:center; }
+
+.liste-bureaux li { align-items:center; }
+.liste-bureaux .urgent span { display:inline-flex; align-items:center; justify-content:center; text-align:center; padding:.45rem 1rem; }
